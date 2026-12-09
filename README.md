@@ -1,6 +1,6 @@
-# java-Minecraft-mod
-ust an ordinary warehouse for a casual player, sharing some homemade mods
 Player-Only Invisible Armor
+
+**English** | [简体中文](README.zh-CN.md)
 
 A lightweight, fully client-side Fabric mod that hides your own armor rendering — keep the protection, lose the look.
 
@@ -19,10 +19,7 @@ This is a purely visual change. The mod never modifies armor items, attributes o
 - **Skin-friendly** — your skin (including outer layers) is fully visible even in full netherite.
 - **Lightweight** — tiny footprint (~3 KB jar), no performance impact, no extra dependencies beyond the Fabric stack.
 - **Non-intrusive** — no items, no blocks, no commands, no gameplay changes. Other players' armor renders normally.
-
-<!-- TODO: if the mod supports a keybind or config toggle, document it here, e.g.:
-- **Toggle anytime** — press `KEY` to switch armor visibility on/off, or edit `config/playeronly_invisible_armor.json`.
--->
+- **Zero setup** — no keybinds or config needed: install the jar and armor rendering is hidden automatically.
 
 ## How It Works
 
@@ -36,7 +33,7 @@ The mod hooks into the player armor rendering pipeline on the client and skips d
 
 | Item | Requirement |
 | --- | --- |
-| Minecraft (Java Edition) | <!-- TODO: fill in exact supported versions, e.g. 26.4 --> |
+| Minecraft (Java Edition) | 26.4 |
 | Mod loader | Fabric Loader |
 | Fabric API | Required |
 | Java | Same as your Minecraft version requires |
@@ -46,7 +43,7 @@ Works alongside most client-side mods (Sodium, Iris, etc.). If you find a confli
 
 ## Installation
 
-1. Install [Fabric Loader](https://fabricmc.net/use/) for your Minecraft version.
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft **26.4**.
 2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and put it in your `mods` folder.
 3. Download `playeronly_invisible_armor-1.1.0.jar` from this repository (click the file, then **Download raw file**).
 4. Drop the jar into your `.minecraft/mods` folder.
@@ -64,20 +61,28 @@ No gameplay change: armor protects you and loses durability exactly as vanilla.
 Yes. The invisibility only applies to your own client's rendering.
 
 **Does it hide elytra or held items?**
-The mod targets worn armor layers. <!-- TODO: adjust if elytra/other layers are also affected -->
+No. Only the four worn armor layers are hidden — elytra, held items and everything else render normally.
+
+**Can I toggle it in-game?**
+Not in the current version — armor is always hidden while the mod is installed. To see your armor again, simply remove the jar from the `mods` folder. An in-game toggle is on the roadmap.
 
 ## Roadmap
 
 - [ ] Config file / keybind toggle for armor visibility
 - [ ] Per-slot control (e.g. hide helmet only)
-- [ ] Publish source code in this repository
+- [x] Publish source code in this repository (recovered from the release jar via decompilation)
 
 <!-- TODO: keep or trim the roadmap to match your actual plans -->
 
+## Credits
+
+- **Mod author & developer:** wilderness980
+- **Documentation writer:** This README was drafted with the assistance of **Doubao AI**.
+
 ## License
 
-<!-- TODO: choose a license, e.g. MIT. Without a license file, default copyright applies and others cannot legally reuse your code. -->
+<!-- TODO: choose a license, e.g. MIT. Without a license file, default copyright applies and others cannot legally reuse your code. -->---
 
----
+Made by a casual player, for casual players — a personal hobby creation, with documentation drafted with **Doubao AI** assistance. Issues and suggestions are welcome!
 
-Made by a casual player, for casual players. Issues and suggestions are welcome!
+个人休闲创意 · 豆包辅助生成
